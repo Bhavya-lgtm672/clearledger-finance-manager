@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — AI Finance Manager",
+  "description": "A personal finance manager with interactive income and expense tracking, category budgets, financial analytics charts, cloud sync, and AI-powered spending insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
